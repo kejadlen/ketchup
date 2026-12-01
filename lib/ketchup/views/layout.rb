@@ -41,7 +41,7 @@ module Ketchup
                    integrity: "sha384-7hgUW1BkCwNIDr3+f0hP+8hquM7MgcycoQUNZVoWpwpivCU7XUiN9jnCr42WayNv",
                    crossorigin: "anonymous")
             script(src: asset_path("/js/app.js"), defer: true)
-            script(src: "https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js",
+            script(src: "https://cdn.jsdelivr.net/npm/alpinejs@3.17.6/dist/cdn.min.js",
                    integrity: "sha384-FYLKjwG3aohNhNZoVG8sY/5ntunm+MqylL90Q+rT3OM7AwV9/BKFjk/RjoIpIgsI",
                    crossorigin: "anonymous", defer: true)
           end
